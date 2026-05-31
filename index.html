@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm5.5 17.5c-1.1 1.6-2.8 2.5-4.7 2.5-1.9 0-3.6-.9-4.7-2.5l-1.4 1.1c1.4 1.8 3.7 2.9 6.1 2.9s4.7-1.1 6.1-2.9l-1.4-1.1zm0-5.5c-1.1 1.6-2.8 2.5-4.7 2.5-1.9 0-3.6-.9-4.7-2.5l-1.4 1.1c1.4 1.8 3.7 2.9 6.1 2.9s4.7-1.1 6.1-2.9l-1.4-1.1zm0-5.5C16.4 7.9 14.7 9 12.8 9s-3.6-.9-4.7-2.5l-1.4 1.1c1.4 1.8 3.7 2.9 6.1 2.9s4.7-1.1 6.1-2.9l-1.4-1.1z" />
+                </svg>
+                <span>Spotify</span>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="nav-item active">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    <span>Início</span>
+                </div>
+                <div class="nav-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M15.5 1h-8C6.12 1 5 2.12 5 3.5v17C5 21.88 6.12 23 7.5 23h8c1.38 0 2.5-1.12 2.5-2.5v-17C18 2.12 16.88 1 15.5 1zm-4 21c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm4.5-4H7V4h9v14z" />
+                    </svg>
+                    <span>Buscar</span>
+                </div>
+                <div class="nav-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+                    </svg>
+                    <span>Sua Biblioteca</span>
+                </div>
+            </nav>
+
+            <div class="divider"></div>
+
+            <nav class="playlists">
+                <div class="playlist-item active">Gostei de Coração</div>
+                <div class="playlist-item">Descobertas Semanais</div>
+                <div class="playlist-item">Sucessos Brasil 2024</div>
+                <div class="playlist-item">Rock Clássico</div>
+                <div class="playlist-item">Indie Pop Mix</div>
+                <div class="playlist-item">Academia</div>
+                <div class="playlist-item">Relaxante</div>
+                <div class="playlist-item">Festas</div>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="search-container">
+                    <input type="text" placeholder="O que você quer ouvir?" class="search-input">
+                </div>
+                <div class="header-right">
+                    <button class="btn-upgrade">Atualizar</button>
+                    <button class="btn-profile">
+                        <span>👤</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Content Grid -->
+            <div class="content">
+                <!-- Section: Featured -->
+                <section class="section">
+                    <h2 class="section-title">Escutado Recentemente</h2>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M12 3v9.28c-.47-.46-1.12-.74-1.84-.74-1.49 0-2.7 1.21-2.7 2.7 0 1.49 1.21 2.7 2.7 2.7 1.49 0 2.7-1.21 2.7-2.7V9h4V3h-4zm7 8.5h2.5v2h-2.5z" />
+                                </svg>
+                            </div>
+                            <h3>Playlist Mix</h3>
+                            <p class="card-subtitle">Mixadas para você</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                            <h3>Hits Atuais</h3>
+                            <p class="card-subtitle">Top músicas agora</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z" />
+                                </svg>
+                            </div>
+                            <h3>Clima Perfeito</h3>
+                            <p class="card-subtitle">Músicas para cada momento</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z" />
+                                </svg>
+                            </div>
+                            <h3>Artistas Favoritos</h3>
+                            <p class="card-subtitle">Seus artistas favoritos</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" />
+                                </svg>
+                            </div>
+                            <h3>Novidades</h3>
+                            <p class="card-subtitle">Lançamentos recentes</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="white">
+                                    <path
+                                        d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z" />
+                                </svg>
+                            </div>
+                            <h3>Análise Anual</h3>
+                            <p class="card-subtitle">Seu resumo do ano</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Playlists -->
+                <section class="section">
+                    <h2 class="section-title">Playlists Populares</h2>
+                    <div class="cards-grid">
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">RWC</div>
+                            <h3>Release Radar</h3>
+                            <p class="card-subtitle">25 de maio</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">DWD</div>
+                            <h3>Discover Weekly</h3>
+                            <p class="card-subtitle">Atualizado toda segunda</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">BHS</div>
+                            <h3>Brasil Hit Songs</h3>
+                            <p class="card-subtitle">200 músicas</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">LRT</div>
+                            <h3>Long Rides Tunes</h3>
+                            <p class="card-subtitle">600+ min</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">GYM</div>
+                            <h3>Gym Motivação</h3>
+                            <p class="card-subtitle">Energia total</p>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-image"
+                                style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">NIG</div>
+                            <h3>Night Vibes</h3>
+                            <p class="card-subtitle">Para relaxar</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section: Recently Played -->
+                <section class="section">
+                    <h2 class="section-title">Tocado Recentemente</h2>
+                    <div class="table-container">
+                        <table class="music-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>TÍTULO</th>
+                                    <th>ARTISTA</th>
+                                    <th>ÁLBUM</th>
+                                    <th>DURAÇÃO</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="table-row">
+                                    <td>1</td>
+                                    <td>Música Incrível 1</td>
+                                    <td>Artista A</td>
+                                    <td>Álbum Top</td>
+                                    <td>3:45</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td>2</td>
+                                    <td>Música Incrível 2</td>
+                                    <td>Artista B</td>
+                                    <td>Álbum Novo</td>
+                                    <td>4:12</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td>3</td>
+                                    <td>Música Incrível 3</td>
+                                    <td>Artista C</td>
+                                    <td>Álbum Hits</td>
+                                    <td>3:30</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td>4</td>
+                                    <td>Música Incrível 4</td>
+                                    <td>Artista D</td>
+                                    <td>Álbum Clássico</td>
+                                    <td>4:05</td>
+                                </tr>
+                                <tr class="table-row">
+                                    <td>5</td>
+                                    <td>Música Incrível 5</td>
+                                    <td>Artista E</td>
+                                    <td>Álbum Recente</td>
+                                    <td>3:55</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Player -->
+    <footer class="player">
+        <div class="player-track-info">
+            <div class="player-image"></div>
+            <div class="player-details">
+                <div class="player-title">Música em Reprodução</div>
+                <div class="player-artist">Nome do Artista</div>
+            </div>
+            <button class="btn-like">♡</button>
+        </div>
+
+        <div class="player-controls">
+            <button class="btn-control">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z" />
+                </svg>
+            </button>
+            <button class="btn-control btn-play">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5v14l11-7z" />
+                </svg>
+            </button>
+            <button class="btn-control">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M16 18l2.29-2.29-4.29-4.29v-6l-2 .02v5.27L9.71 9.71 12 7.42V5L4 11l8 6z" />
+                </svg>
+            </button>
+
+            <div class="progress-container">
+                <span class="time">1:23</span>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <span class="time">4:05</span>
+            </div>
+        </div>
+
+        <div class="player-volume">
+            <button class="btn-control">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.26 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z" />
+                </svg>
+            </button>
+            <div class="volume-bar">
+                <div class="volume-fill"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
